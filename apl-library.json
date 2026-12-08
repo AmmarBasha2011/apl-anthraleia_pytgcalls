@@ -1,0 +1,20 @@
+{
+  "name": "anthraleia_pytgcalls",
+  "package": "anthraleia-pytgcalls",
+  "version": "1.0.0",
+  "title": "مكتبة anthraleia_pytgcalls — مكتبة pytgcalls للغة APL للغة APL",
+  "description": "مكتبة pytgcalls للغة APL. كلمات عربية للغة APL تلف حزمة pytgcalls.",
+  "entry": "anthraleia_pytgcalls_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anthraleia-pytgcalls"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anthraleia_pytgcalls"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anthraleia_pytgcalls"
+}
